@@ -1,10 +1,6 @@
 Welcome to the Mikroelektromechanikai-rendszerek wiki!
 
-Alkatrészek: 
-micro:bit vezérlő 7ezer/db (1 darab vagy 2 darab) rádiós kommunikációval
-2 darab micro:bit csatlakozótalp
-2-2 darab 12és5 Voltos szünetmentes tápegység (áramszünet esetén működnie kell 6 órás működési idő)
-ABUS LS1020 infra fénysorompó 4pár (adó/vevő)
-4 darab 3színű LED fényforrású 12 Voltos közlekedési lámpa
-4 darab Hama okos kültéri wifi kamera 1080P, éjjellátó 
-ubiquiti locom2 nanostation 1 darab (internet ap-ja)
+Honnan jött az ötlet?
+
+Pápa és Győr között mentem kocsival és kisebb településeken amik nem tudnak pályázni támogatásra azoknál a falvaknál vannak útkereszteződések és nagy az átmenő forgalom de nincsen közlekedési lámpa és körforgalom nem valósítható meg. Miközben álltam a dugóban kigondoltam, hogy egy mi lenne ha mégis lenne megoldás. 
+Fő szempont volt az, hogy nagyon alacsony költségvetésű eszközökkel egy biztonságos működést lehessen megvalósítani. Ezért gondoltam a mikrokontrollere. Miközben közlekedtem, a közlekedési morál nem túl fejlett ebben az országban. Nagyon sok a gyorshajtó, sokan nem állnak meg stop táblánál, rendőri jelenlét meg nem lehet 0-24 órában. Gondoltunk arra, hogy kilehessen egészíteni egy push üzenetet küldő kamerarendszerre ami szintén költségekben szintén alacsony lenne.
