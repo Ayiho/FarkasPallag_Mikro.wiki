@@ -27,7 +27,7 @@ Makrai táp
 2 darab mikrobit port foglalatra (forrasztható)
 4 darab közlekedés lámpa (trial fényű/3fényű)
 4 darab Cloud kamerára
-
+Kamerák távfelügyeletéhez androidot futtató 10 colos tabletre
 Szünetmentesítés.
 Egyedül az infrakapuk melyek 12 Voltos feszültség tartományban működnek ezért megint a költséghatékony szempontjából egy saját összeállítású szünetmentes tápot szükséges összeállítani. A szünetmentes tápegység alapja kettő darab 12 Volt, 7 Amper órás akkumlátor biztosítja. Az eszközök áramfelvétele annyira kevés, hogy akár a 10-12 órás szünetmentesítést meglehet így oldani. Hiszen egy riasztó rendszernél akár egy darab 7 amperes akkumlátorral fellehet tartani a 24 órás üzemidőt.(lekapcsolják az áramot az 24órán keresztül tud még menni)
 Az akkumlátor töltését és a folyamatos tápfeszültséget egy Makrai típúsú tápegységgel képzeltük el. A szünetmentesítés alapban 12 Voltos amivel már lehet táppal ellátni a LED-es közlekedési lámpatesteket és az infra kapukat. A kamerák és a vezérlők 5 Voltos bemeneti feszültséget igényelnek. A feszültség transzformációt egy normál 3-5 Amperes 12V/5V konvertellel lehet megoldani.
