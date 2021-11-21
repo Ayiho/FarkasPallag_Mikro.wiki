@@ -20,6 +20,14 @@ Nagy előny, hogy ha a kamerák egyenként is tudnak a belépés jogosultságú 
 A megfigyelő rendszerhez bármely internet kapcsolat típus megfelelő. Lehet az GPRS alapú internet vagy vezetékes AP által biztosított rádiós internetkapcsolat is.(4G,4G) Mobilinternet kapcsolatnál bármely szolgáltató korlátlan forgalmú kártyája megfelelő egy szünetmentesített wifi modem által. Ha lakóház van a környékén akkor igénybe lehet venni a vezetékes internetet, elég egy AP-t (Access Point) felszerelni.
 Ezeknek a kritériumoknak több kamera is megfelel. AV tech kültéri kamerái IP65-ös megfelel, Hama okos kültéri kamera is megfelel. Itt csak az ár volt a döntő, hiszen az AV tech kamerák egy picit kisebb felbontásúak de árban tízszeres kategóriába tartoznak mint a Hama. Mindkettő rendelkezik akár Androidos távoli konfigurációs szoftverrel.
 Milyen eszközök lesznek konkrétan?
+2 darab 7 amperes akkumlátor 12V/5V akku
+Makrai táp
+12Volt/5Voltos feszültség konverterre
+2 mikrobit vezérlő
+2 darab mikrobit port foglalatra (forrasztható)
+4 darab közlekedés lámpa (trial fényű/3fényű)
+4 darab Cloud kamerára
+
 Szünetmentesítés.
 Egyedül az infrakapuk melyek 12 Voltos feszültség tartományban működnek ezért megint a költséghatékony szempontjából egy saját összeállítású szünetmentes tápot szükséges összeállítani. A szünetmentes tápegység alapja kettő darab 12 Volt, 7 Amper órás akkumlátor biztosítja. Az eszközök áramfelvétele annyira kevés, hogy akár a 10-12 órás szünetmentesítést meglehet így oldani. Hiszen egy riasztó rendszernél akár egy darab 7 amperes akkumlátorral fellehet tartani a 24 órás üzemidőt.(lekapcsolják az áramot az 24órán keresztül tud még menni)
 Az akkumlátor töltését és a folyamatos tápfeszültséget egy Makrai típúsú tápegységgel képzeltük el. A szünetmentesítés alapban 12 Voltos amivel már lehet táppal ellátni a LED-es közlekedési lámpatesteket és az infra kapukat. A kamerák és a vezérlők 5 Voltos bemeneti feszültséget igényelnek. A feszültség transzformációt egy normál 3-5 Amperes 12V/5V konvertellel lehet megoldani.
